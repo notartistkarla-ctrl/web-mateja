@@ -1,0 +1,76 @@
+{
+    "header": {
+            "name": "Mateja Šekelja",
+            "portfolio": "Portfolio",
+            "about": "O meni",
+            "contact":"Kontakt",
+            "hrv": "hrv",
+            "eng": "eng"
+        },
+    "footer": {
+            "email": "E-mail: matejasekelja@gmail.com",
+            "social": "Social",
+            "business": "MALI ZMAJ, obrt za vizualne i audio usluge",
+            "copyright": "Sva prava pridržena.",
+            "design": "Web dizajnerica: Mateja Šekelja",
+            "development": "Web developerica: Karla Kralj"
+        },
+
+    "home": {
+        "illustrations": {
+            "title": "Ilustracije",
+            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+        },
+        "design": {
+            "title": "Ilustracije",
+            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+        },
+        "music": {
+            "title": "Ilustracije",
+            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+        },
+        "video": {
+            "title": "Ilustracije",
+            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+        }
+    },
+
+    "illustrations": {
+        "title": "Ilustracije",
+        "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo",
+        "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo"
+    },
+
+    "design": {
+        "title": "Ilustracije",
+        "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo"
+    },
+
+    "music": {
+        "title": "Ilustracije",
+        "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo"
+    },
+    "video": {
+        "title": "Ilustracije",
+        "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo"
+    },
+
+    "about": {
+        "title": "O meni",
+        "liner": "pozdrav, ja sam Mateja!",
+        "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo",
+        "last": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo",
+        "button": "Kontakt"
+    },
+
+    "contact" :  {
+        "title": "Kontakt",
+        "email": "E-mail: matejasekelja@gmail.com",
+        "mob": "091 1234 5678",
+        "social": "Social"
+    }
+
+
+
+}
