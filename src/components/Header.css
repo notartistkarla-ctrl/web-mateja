@@ -1,0 +1,56 @@
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--primary-dark);
+  z-index: 100;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 24px;
+}
+
+.logo {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+.nav {
+  display: flex;
+  gap: 100px;
+  font-weight: 100;
+  align-items: center;
+
+}
+a {
+    color: var(--primary-light);
+    text-decoration: none;
+    font-size: 1.3rem;
+}
+a.active {
+    color: var(--accent);
+}
+a:hover {
+    color: var(--hover);
+}
+
+button {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--primary-light);
+}
+button:hover {
+  color: var(--hover);
+}
+

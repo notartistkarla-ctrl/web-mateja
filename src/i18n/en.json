@@ -1,19 +1,19 @@
 {
     "header": {
             "name": "Mateja Šekelja",
-            "portfolio": "Portfolio",
-            "about": "O meni",
-            "contact":"Kontakt",
-            "hrv": "hrv",
-            "eng": "eng"
+            "portfolio": "PORTFOLIO",
+            "about": "ABOUT ME",
+            "contact":"CONTACT"
         },
     "footer": {
-            "email": "E-mail: matejasekelja@gmail.com",
-            "social": "Social",
-            "business": "MALI ZMAJ, obrt za vizualne i audio usluge",
-            "copyright": "Sva prava pridržena.",
-            "design": "Web dizajnerica: Mateja Šekelja",
-            "development": "Web developerica: Karla Kralj"
+            "email-text": "E-mail:",
+            "email": "matejasekelja@gmail.com",
+            "social": "Social:",
+            "business": "MALI ZMAJ, visual and audio services ©2026. All rights reserved.",
+            "design": "Web designer:",
+            "design-name": "Mateja Šekelja",
+            "development": "Web developer:",
+            "development-name": "Karla Kralj"
         },
 
     "home": {

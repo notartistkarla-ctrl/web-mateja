@@ -2,26 +2,21 @@
   font-family: "Oswald", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
+  font-size: 1rem;
   line-height: 1.5;
-  font-weight: 400;
 
   --primary-dark: #053052;
-  --primary-light: #E9F4FF;
-  --accent: #F58123;
+  --primary-light: #e9f4ff;
+  --accent: #f58123;
+  --hover: #ffb374;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+* {
+  box-sizing: border-box;
 }
 
 body {
@@ -33,6 +28,7 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
+  background-color: var(--primary-dark);
 }
 
 h1 {
@@ -41,29 +37,11 @@ h1 {
   line-height: 1.1;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
 p {
   font-weight: light;
 }
 
-@media (prefers-color-scheme: light) {
+/* @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
     background-color: #ffffff;
@@ -75,3 +53,4 @@ p {
     background-color: #f9f9f9;
   }
 }
+ */
