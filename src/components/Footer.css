@@ -6,30 +6,35 @@
   color: var(--primary-light);
   font-weight: lighter;
   z-index: 100;
+}
+.footer-inner {
   display: flex;
   flex-direction: row;
-  gap: 16px;
+  gap: 20px;
   align-items: center;
   justify-content: space-between;
-  width: 1200px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 15px 24px;
 }
-p {
+p, a {
   margin: 0;
 }
-a {
-  font-size: 1rem;
-}
+
+.design,
+.development,
 .social {
   display: flex;
   flex-direction: column;
   align-items: center;
+  line-height: 1.1rem;
+
+}
+.social {
   gap: 10px;
 }
 .icon a {
-    margin: 5px;
-    font-size: 1.5rem;
+  margin: 5px;
 }
 .email {
   display: flex;
@@ -37,15 +42,18 @@ a {
   align-items: center;
   gap: 10px;
 }
-.design {
+.group-contact,
+.group-people {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap: 50px;
   align-items: center;
-  line-height: 1.1rem;
+  justify-content: space-between;
 }
-.development {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  line-height: 1.1rem;
+@media screen and (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center;
+  }
+
 }

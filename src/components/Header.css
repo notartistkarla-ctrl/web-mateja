@@ -27,18 +27,23 @@
   gap: 100px;
   font-weight: 100;
   align-items: center;
-
 }
 a {
-    color: var(--primary-light);
-    text-decoration: none;
-    font-size: 1.3rem;
+  color: var(--primary-light);
+  text-decoration: none;
 }
 a.active {
-    color: var(--accent);
+  color: var(--accent);
 }
 a:hover {
-    color: var(--hover);
+  color: var(--hover);
+}
+
+.menu-btn {
+  background-color: none;
+  border: none;
+  cursor: pointer;
+  display: none;
 }
 
 button {
@@ -47,10 +52,31 @@ button {
   border: none;
   cursor: pointer;
   font: inherit;
-  font-size: 1rem;
   color: var(--primary-light);
 }
 button:hover {
   color: var(--hover);
 }
 
+
+
+@media screen and (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    right: 10%;
+    top: 50px;
+    background-color: var(--primary-dark);
+    flex-direction: column;
+    gap: 50px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--accent);
+  }
+  .nav.open {
+    display: flex;
+  }
+}

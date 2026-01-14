@@ -2,6 +2,8 @@ import React from "react";
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faBars } from "@fortawesome/free-solid-svg-icons";
 import "i18next";
 import "./Header.css";
 
@@ -29,6 +31,9 @@ export default function Header() {
     <header className="header">
       <div className="container">
         <div className="logo">{t("header.name")}</div>
+        <button type="button" className="menu-btn" onClick={toggleMenu}>
+          <FontAwesomeIcon icon={faBars} />{" "}
+        </button>
         <nav className={`nav ${open ? "open" : "closed"}`}>
           <NavLink
             to="/"

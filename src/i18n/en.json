@@ -16,25 +16,94 @@
             "development-name": "Karla Kralj"
         },
 
-    "home": {
-        "illustrations": {
-            "title": "Ilustracije",
-            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+    "services": {
+        "items": [
+        {
+            "type":"images",
+            "title": "Illustrations",
+            "description": "Personalized illustrations of people and animals excellent for gifts, profiles, brands, illustrations for web-sites, merch, social media, children's books and more.",
+            "folder": "public/illustrations",
+            "media": [
+                "afro.webp", 
+                "cat.png", 
+                "freckle.webp", 
+                "curly.webp", 
+                "deadpool.webp", 
+                "demon.webp", 
+                "gay.jpg", 
+                "girl.webp", 
+                "hawke.webp", 
+                "heroji.webp", 
+                "hipster.webp", 
+                "judy.jpg", 
+                "lik.webp", 
+                "lion.webp", 
+                "mafija.webp", 
+                "man.webp", 
+                "neil.webp", 
+                "succ.webp", 
+                "violet.webp"
+            ]
         },
-        "design": {
-            "title": "Ilustracije",
-            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
+        {
+            "type": "images",
+            "title": "Design",
+            "description": "Design of logotype, visual identity, banners, posters, business cards, broshures, social media vizuals, designing and buildin web sites and more.",
+            "folder": "public/design",
+            "media": [
+                "fakmanda.webp", 
+                "martinssurfers.wabp", 
+                "qart1.webp", 
+                "qart2.webp", 
+                "qart3.webp", 
+                "ranchterra.webp", 
+                "rocks.webp", 
+                "rocksandstars.webp", 
+                "rockslaptop.webp", 
+                "rocksposter.jpg", 
+                "swashtara1.webp", 
+                "swashtara2.webp", 
+                "swashtara3.webp", 
+                "vinyl.jpg", 
+                "wanted.webp"
+            ]
         },
-        "music": {
-            "title": "Ilustracije",
-            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
-        },
-        "video": {
-            "title": "Ilustracije",
-            "description": "Personalizirane ilustracije osoba i životinja... DOVRŠI"
-        }
-    },
+        {
+            "type":"video",
+            "title": "Music",
+            "description": "Recording vocals, making jingles, recording piano and guitar and more.",
+            "folder": "public/music",
+            "media": [
+                "https://www.youtube.com/embed/FBDOHVTut68?si=vc7xZmQcX4zKyH5O",
+                "https://www.youtube.com/embed/Ru8vGqs-IOc?si=ARc4njoZUxT51Quf",
+                "https://www.youtube.com/embed/yf7kUstWnFw?si=JT4CiCOT7U8YxLB-",
+                "https://www.youtube.com/embed/2A2Xm1wOFBc?si=dX2EUBEqHaWG5-i1",
+                "https://www.youtube.com/embed/IxvbRxO6Q94?si=CxBr7ej9Jd1RSVr3",
+                "https://www.youtube.com/embed/_q_XmzYew-c?si=U2MfRvgru1UA-2AF",
+                "https://www.youtube.com/embed/ta05mZMd3NU?si=KMYbBjklCil8cVcw",
+                "https://www.youtube.com/embed/Oei8xvGCyo4?si=StpWsqI1-ppGtkfg",
+                "https://www.youtube.com/embed/klMkD348Y3w?si=bK8YbBXTAJ374WXV"
+                
+            ]
 
+        },
+        {
+            "type":"video",
+            "title": "Video",
+            "description": "Editing and post production, simple animations, removing green screens, color corection and lighting, adjusting for social media and more.",
+            "folder": "public/video",
+            "media": [
+                "https://www.youtube.com/embed/UZlPupO23RE?si=6kIxX4XAFvmRRzGQ",
+                "https://www.youtube.com/embed/lP13uG4DYt4?si=KWRq4MHoIbPg8fEZ",
+                "https://www.youtube.com/embed/VI6hhWAQHa4?si=pjkj07d0_FR58ETw",
+                "https://www.youtube.com/embed/rnVe9qIbnOE?si=Ftb1WlDalplunbh2",
+                "https://www.youtube.com/embed/-yDzg4Le6hE?si=z0LBRhSaFKtmR0za",
+                "https://www.youtube.com/embed/ocjjBt-6IeY?si=r01gOjIaCJH-SSBp"
+            ]
+
+        }
+        ]
+    },
     "illustrations": {
         "title": "Ilustracije",
         "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco labo",

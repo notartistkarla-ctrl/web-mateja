@@ -1,0 +1,18 @@
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.carousel-image img {
+  width: 300px;
+  height: auto;
+  object-fit: cover;
+}
+
+.carousel button {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
